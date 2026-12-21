@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner-en.svg" alt="Tecno Casas, real estate platform" width="100%" />
+</p>
+
 # Tecno Casas
 
 [Español](README.es.md)
